@@ -17,6 +17,7 @@
 
 ### [🌾 RuralConnect](#)
 LINK: https://ruralconnectclassrooms.netlify.app/
+
 An **educational platform for rural students and teachers**, aiming to bridge the digital divide in education.  
 *Technologies:* Firebase, HTML, CSS, JavaScript  
 
